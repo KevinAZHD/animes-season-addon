@@ -154,18 +154,18 @@
       "description": "Genres: Historical, Josei, Romance, Time Travel\nOn rainy days, Hina Katagiri always dreams about her younger self playing with a mysterious boy, but she assumes these thoughts are nothing more than a childhood fantasy. Now a high school student, she focuses on her club activities and protecting her great-grandmother's necklace.\n\nWhile at school, Hina is inexplicably transported to the backyard of a mansion, where she is greeted by one of its inhabitants, Takaaki Hongou. He mistakes the girl for his fiancée, Hinako Kitamine, but Hina, believing she is in a dream, plays along with the misunderstanding. It is when Hina comes face-to-face with the real Hinako that she realizes the severity of her situation: somehow, she has been sent to the year 1907. In addition, she has lost her heirloom necklace at Takaaki's house. With Hinako's assistance, Hina continues to masquerade as her in order to access the Hongou household. However, Hina's plan begins to fall apart when she starts to develop feelings for Takaaki, all while the path to her former life becomes increasingly uncertain.\n\n[Written by MAL Rewrite]"
     },
     {
-      "id": "kitsu:49849",
-      "type": "series",
-      "name": "Tenkaichi: Nihon Saikyou Bugeisha Ketteisen",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx193296-jbZOdDKmrIVO.jpg",
-      "description": "Genres: Action, Historical, Martial Arts, Samurai, Seinen\nThis is not history as we know it. The year is 1600. Ten years have passed since Oda Nobunaga unified the whole of Japan. When Nobunaga realizes he is nearing the end of his life, he announces that he will hand over the reins of power to whoever brings him the strongest warrior. The generals, whose dreams of conquering the country had been crushed, put up their own strongest warriors and aim to become the king of the country!\n\n(Source: Kodansha USA)"
-    },
-    {
       "id": "tt48285345",
       "type": "series",
       "name": "Houkago no Idol ni wa Himitsu ga Aru",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217457-6ULbOL7Wg4pU.jpg",
       "description": "Genres: Romance, School\nHiruno Hizashi, a freshman at a super-elite high school, has just finished his first academic proficiency test of the year. He anxiously awaits the results, which will set the tone for his next three years at school. But due to a mistake on his answer sheet, he receives an abysmal score and gets sent to remedial lessons! If there's one silver lining, he's not the only one—and his comrade could be the girl of his dreams?!\n\n(Source: Yen Press)"
+    },
+    {
+      "id": "kitsu:49849",
+      "type": "series",
+      "name": "Tenkaichi: Nihon Saikyou Bugeisha Ketteisen",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx193296-jbZOdDKmrIVO.jpg",
+      "description": "Genres: Action, Historical, Martial Arts, Samurai, Seinen\nThis is not history as we know it. The year is 1600. Ten years have passed since Oda Nobunaga unified the whole of Japan. When Nobunaga realizes he is nearing the end of his life, he announces that he will hand over the reins of power to whoever brings him the strongest warrior. The generals, whose dreams of conquering the country had been crushed, put up their own strongest warriors and aim to become the king of the country!\n\n(Source: Kodansha USA)"
     },
     {
       "id": "tt37542850",
@@ -175,18 +175,18 @@
       "description": "Genres: Action, Kids, Sci-Fi, Time Travel\nA secret organization known as the Spacetime Police Special Task Force, nicknamed the \"Rewinders,\" exists to save those who have died tragic, untimely death. Their weapon, the \"Retry Eye,\" is a time machine implanted in their right eye. To solve each case, they'll rewind time dozens, hundreds, even thousands of times, until the future is changed.\n\n(Source: MAL News)"
     },
     {
-      "id": "tt49562591",
-      "type": "series",
-      "name": "Shiawase Kanako no Koroshiya Seikatsu",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218439-deyWUlrU5uk4.jpg",
-      "description": "Genres: Adult Cast, Comedy\nDue to the constant mistreatment she received while working for an advertising agency, Kanako Nishino—an emotional girl with a penchant for animal-based puns—decided to quit her job and search for a better one. To her surprise, Kanako finds out that the new company she has applied for is actually an assassins' organization, and she passes the entrance exam with flying colors! Kanako begins her new and exciting life as a professional assassin.\n\n[Written by MAL Rewrite]"
-    },
-    {
       "id": "kitsu:50944",
       "type": "series",
       "name": "Boku no Suki na Hito ga Suki na Hito",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216312-gbIA5ujUIr37.jpg",
       "description": "Genres: Comedy, Love Polygon, Romance, School, Seinen\nSora Akizuki, a second-year high school student, gets rejected by his junior and crush, Miya Fuwa, because she is in love with Asahi Suzukaze—the president of the \"Clinical Trials Club.\" To learn more, Sora decides to join the mysterious club. There, he is shocked to discover that Asahi actually has a crush on the \"Clinical Trials Prince,\" a boy who saved her through a clinical trial program when she was sick as a child. Unbeknownst to anyone, the childhood prince Asahi is looking for is actually Sora himself back in elementary school.\n\n(Source: MAL News)"
+    },
+    {
+      "id": "tt49562591",
+      "type": "series",
+      "name": "Shiawase Kanako no Koroshiya Seikatsu",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218439-deyWUlrU5uk4.jpg",
+      "description": "Genres: Adult Cast, Comedy\nDue to the constant mistreatment she received while working for an advertising agency, Kanako Nishino—an emotional girl with a penchant for animal-based puns—decided to quit her job and search for a better one. To her surprise, Kanako finds out that the new company she has applied for is actually an assassins' organization, and she passes the entrance exam with flying colors! Kanako begins her new and exciting life as a professional assassin.\n\n[Written by MAL Rewrite]"
     },
     {
       "id": "tt41153966",
@@ -201,6 +201,16 @@
       "name": "Free Fire Daybreak",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187361-dVnt8gXOZJPw.jpg",
       "description": "Genres: Action\nIn the near-future city of New Dawn, ruled by the powerful Horizon Corporation, 16-year-old Kelly becomes entangled in the experimental \"Project Bloom\" and awakens \"Limit Break\", an extraordinary ability capable of unlocking anything that has been sealed away.\n\nAs fragments of her past begin to resurface, Kelly joins newfound allies to uncover the conspiracy surrounding Horizon Corporation and confront the forces threatening the future of New Dawn.\n\nWhat fate lies ahead?\n\n(Source: Garena)"
+    },
+    {
+      "id": "tt39123115",
+      "type": "movie",
+      "name": "Meitantei Conan Movie 30: Futari no Sherlock",
+      "poster": "https://cdn.myanimelist.net/images/anime/1437/161471l.jpg",
+      "behaviorHints": {
+        "defaultVideoId": "tt39123115"
+      },
+      "description": "Genres: Detective, Mystery, Shounen\nThirtieth Meitantei Conan movie."
     }
   ]
 }
