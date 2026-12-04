@@ -50,18 +50,18 @@
       "description": "Genres: Comedy, Ecchi, School, Shounen\nUme Mizunoe is a literary prodigy: he consistently earns perfect scores and even wins awards in Japanese literature. Unfortunately for him, he is utterly incompetent when it comes to mathematics and science. To improve Ume's academic record and increase his chances of receiving a favorable recommendation in the future, his homeroom teacher, Satomi Hiratsuka, throws him into the student council as its new secretary.\n\nMuch to Ume's surprise, each and every member of the student council seems to have their screws loose! The president is a closet pervert, the treasurer is feared for her intimidating presence, the public relations officer is a troublemaker who loves getting under people's skin, and the general affairs officer is a tiny, catlike girl. Nevertheless, Ume gradually finds an odd sense of belonging among these questionable misfits, making every new shenanigan unforgettable.\n\n[Written by MAL Rewrite]"
     },
     {
-      "id": "kitsu:48960",
-      "type": "series",
-      "name": "Tokyo Revengers: Santen Sensou-hen",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178083-bg7pg6TCHwtG.jpg",
-      "description": "Genres: Action, Delinquents, Drama, Shounen, Time Travel\nSequel to Tokyo Revengers: Tenjiku-hen."
-    },
-    {
       "id": "kitsu:50743",
       "type": "series",
       "name": "Tempal: Item no Chikara",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212888-NhyvqPt5aIuJ.jpg",
       "description": "Genres: Action, Fantasy, Video Game\nShin Youngwoo (a.k.a. Grid), an unlucky man in life and a low-level player in the popular VR game \"Satisfy,\" finds a powerful item that earns him a rare legendary class title: \"Pagma's Successor.\" He's now a skilled blacksmith who can forge unique weapons and equip the game's most powerful gear. Grid resolves to use his new abilities to achieve fame and fortune, but as his very existence begins to stir up trouble in Satisfy, he realizes that life as a legend may be more than he bargained for...\n\n(Source: Tapas Media)"
+    },
+    {
+      "id": "kitsu:48960",
+      "type": "series",
+      "name": "Tokyo Revengers: Santen Sensou-hen",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178083-bg7pg6TCHwtG.jpg",
+      "description": "Genres: Action, Delinquents, Drama, Shounen, Time Travel\nSequel to Tokyo Revengers: Tenjiku-hen."
     },
     {
       "id": "kitsu:50827",
@@ -150,6 +150,13 @@
       "description": "Genres: Seinen, Sports, Team Sports\nSecond season of Ao Ashi."
     },
     {
+      "id": "kitsu:50764",
+      "type": "series",
+      "name": "Kyouran Reijou Nia Liston",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206949-4HYI3YuP0eLI.png",
+      "description": "Genres: Fantasy, Reincarnation\nLying on her deathbed with seemingly no chance at recovery, a young Nia Liston is soon to succumb to her illness. Unable to give up hope, her parents desperately search for a cure in even the most obscure places, leading to the appearance of a hooded man claiming he can help rid Nia of her condition. But rather than curing her, the hooded man transplants the soul of a deceased hero who was undefeated in battle into the girl's frail body.\n\nGiven a second chance at life as Nia, the hero is determined to recover her new body's strength by using a technique known as chi to target and eliminate the illness at its roots. With her enthusiastic hunger for combat having also been carried over, Nia is eager to return to exploring the world. However, the hero's restless soul yearns to find a worthy opponent who can defeat her on the battlefield, sparking chaos wherever Nia may go.\n\n[Written by MAL Rewrite]"
+    },
+    {
       "id": "kitsu:45666",
       "type": "movie",
       "name": "Mahoutsukai no Yoru",
@@ -158,13 +165,6 @@
         "defaultVideoId": "kitsu:45666"
       },
       "description": "Genres: Mystery, Supernatural\nSet near the end of the Showa period in the late 1980s, an old mansion in Misaki Town is rumored to be the home of a witch.\n\nAoko abruptly enters the world of magi after her grandfather suddenly decides to have Aoko become the Aozaki family's successor. Since then, Aoko moves into the Kuonji Mansion and begins to learn magecraft from the young magus Alice Kuonji, the rumored witch of the mansion. After witnessing the two using magecraft, Soujuurou Shizuki is also forced to live with them until a rune to remove his memories is discovered. \n\n(Source: Type-Moon Fandom Wiki)"
-    },
-    {
-      "id": "kitsu:50764",
-      "type": "series",
-      "name": "Kyouran Reijou Nia Liston",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206949-4HYI3YuP0eLI.png",
-      "description": "Genres: Fantasy, Reincarnation\nLying on her deathbed with seemingly no chance at recovery, a young Nia Liston is soon to succumb to her illness. Unable to give up hope, her parents desperately search for a cure in even the most obscure places, leading to the appearance of a hooded man claiming he can help rid Nia of her condition. But rather than curing her, the hooded man transplants the soul of a deceased hero who was undefeated in battle into the girl's frail body.\n\nGiven a second chance at life as Nia, the hero is determined to recover her new body's strength by using a technique known as chi to target and eliminate the illness at its roots. With her enthusiastic hunger for combat having also been carried over, Nia is eager to return to exploring the world. However, the hero's restless soul yearns to find a worthy opponent who can defeat her on the battlefield, sparking chaos wherever Nia may go.\n\n[Written by MAL Rewrite]"
     },
     {
       "id": "kitsu:50404",
@@ -265,18 +265,18 @@
       "description": "Genres: Comedy, Harem, Romance, School\nSecond part of Chitose-kun wa Ramune Bin no Naka."
     },
     {
-      "id": "kitsu:50607",
-      "type": "series",
-      "name": "Tensei Goblin Dakedo Shitsumon Aru?",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209219-3yhKlRx0LX3p.jpg",
-      "description": "Genres: Fantasy, Isekai, Reincarnation, Seinen\nOffice worker Akira Yagami's altruistic nature usually gets him the short end of the stick. When he dies after saving a kid from oncoming traffic...he reincarnates in another world as a goblin?! Normally, goblins only live for seven days, but Akira's newfound powers let him defy the species' normal life span... and are the key to his path to becoming the strongest goblin ever!\n\n(Source: Yen Press)"
-    },
-    {
       "id": "kitsu:50697",
       "type": "series",
       "name": "Sekai Saikyou no Majo, Hajimemashita",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
       "description": "Genres: Adventure, Comedy, Fantasy\nWhen Lorna manifests a completely useless ability, she's labeled an embarrassment to her family and kicked out of the house. With no money or food, she's about to hit rock bottom. But then, she figures out how to use her supposedly worthless SSS-Rank skill, \"Internet.\" This cheat-level talent gives her the know-how to gather an unlimited amount of valuable items and easily acquire rare equipment. Armed with godlike knowledge, Lorna's free to do anything she wants! If only she could figure out what \"lmfao\" means...\n\n(Source: Yen Press)"
+    },
+    {
+      "id": "kitsu:50607",
+      "type": "series",
+      "name": "Tensei Goblin Dakedo Shitsumon Aru?",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209219-3yhKlRx0LX3p.jpg",
+      "description": "Genres: Fantasy, Isekai, Reincarnation, Seinen\nOffice worker Akira Yagami's altruistic nature usually gets him the short end of the stick. When he dies after saving a kid from oncoming traffic...he reincarnates in another world as a goblin?! Normally, goblins only live for seven days, but Akira's newfound powers let him defy the species' normal life span... and are the key to his path to becoming the strongest goblin ever!\n\n(Source: Yen Press)"
     },
     {
       "id": "kitsu:50336",
