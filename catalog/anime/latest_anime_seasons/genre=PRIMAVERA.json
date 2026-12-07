@@ -67,12 +67,12 @@
       "description": "Genres: Comedy, Romance, School, Shoujo\nIn middle school, Hiro Momose was bullied and forced to be an errand girl for delinquents. Now a high school freshman, she is hoping to turn over a new leaf. Although the requirement states that each student must join a club, the clumsy Hiro is rejected by every club she has visited. Because of this, she ends up joining the \"Helper's Club,\" a group on the verge of disbanding with Dan Ichikura as its sole member.\n\nOn the surface, Ichikura seems like the perfect boy—boasting good grades, athleticism, and a reliable nature. However, he harbors a secret that hits a bit too close to home for Hiro: he was once a delinquent. When she finds out, Ichikura swears her to secrecy. Now, Hiro must avoid returning to her middle school days and make this chance encounter work out for them both.\n\n[Written by MAL Rewrite]"
     },
     {
-      "id": "tt33424346",
+      "id": "tt8201848",
       "type": "movie",
       "name": "GIRLS BAND CRY THE MOVIE",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199152-G25rz6ebaBn6.jpg",
       "behaviorHints": {
-        "defaultVideoId": "tt33424346"
+        "defaultVideoId": "tt8201848"
       },
       "description": "Genres: Drama, Music\nCompletely new movie for Girls Band Cry."
     },
@@ -147,18 +147,18 @@
       "description": "Genres: CGDCT, Comedy, School, Seinen\nFifth season of Minami-ke."
     },
     {
-      "id": "tt42206996",
-      "type": "series",
-      "name": "Namida Ame to Serenade",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207692-Zvrn2flEjaTW.jpg",
-      "description": "Genres: Historical, Josei, Romance, Time Travel\nOn rainy days, Hina Katagiri always dreams about her younger self playing with a mysterious boy, but she assumes these thoughts are nothing more than a childhood fantasy. Now a high school student, she focuses on her club activities and protecting her great-grandmother's necklace.\n\nWhile at school, Hina is inexplicably transported to the backyard of a mansion, where she is greeted by one of its inhabitants, Takaaki Hongou. He mistakes the girl for his fiancée, Hinako Kitamine, but Hina, believing she is in a dream, plays along with the misunderstanding. It is when Hina comes face-to-face with the real Hinako that she realizes the severity of her situation: somehow, she has been sent to the year 1907. In addition, she has lost her heirloom necklace at Takaaki's house. With Hinako's assistance, Hina continues to masquerade as her in order to access the Hongou household. However, Hina's plan begins to fall apart when she starts to develop feelings for Takaaki, all while the path to her former life becomes increasingly uncertain.\n\n[Written by MAL Rewrite]"
-    },
-    {
       "id": "kitsu:50918",
       "type": "series",
       "name": "Maiden Blood",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215791-VYBlCVJV5P94.jpg",
       "description": "Genres: Action, Fantasy\nArmageddon has overturned the world's destiny, where an Evil God has risen after gaining power from the ego of humans who feared death. As a result, eight billion people were sacrificed, leaving only a handful of survivors to exist merely as playthings for the god in a world shrouded in eternal darkness. In this twisted world where logic is gone, human blood has become everything—from currency and fuel to a forbidden weapon forged by sorcerers to eradicate demons.\n\nEva and Epica are a pair of sisters bound by a tragic fate in the midst of this apocalypse. The younger sister, Epica, is the ultimate blood-battle human who has lost her soul, while the older sister, Eva, was born unable to walk. However, only Eva's blood can awaken Epica's power to fight against the demons that have defiled the world.\n\n(Source: MAL News)"
+    },
+    {
+      "id": "tt42206996",
+      "type": "series",
+      "name": "Namida Ame to Serenade",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207692-Zvrn2flEjaTW.jpg",
+      "description": "Genres: Historical, Josei, Romance, Time Travel\nOn rainy days, Hina Katagiri always dreams about her younger self playing with a mysterious boy, but she assumes these thoughts are nothing more than a childhood fantasy. Now a high school student, she focuses on her club activities and protecting her great-grandmother's necklace.\n\nWhile at school, Hina is inexplicably transported to the backyard of a mansion, where she is greeted by one of its inhabitants, Takaaki Hongou. He mistakes the girl for his fiancée, Hinako Kitamine, but Hina, believing she is in a dream, plays along with the misunderstanding. It is when Hina comes face-to-face with the real Hinako that she realizes the severity of her situation: somehow, she has been sent to the year 1907. In addition, she has lost her heirloom necklace at Takaaki's house. With Hinako's assistance, Hina continues to masquerade as her in order to access the Hongou household. However, Hina's plan begins to fall apart when she starts to develop feelings for Takaaki, all while the path to her former life becomes increasingly uncertain.\n\n[Written by MAL Rewrite]"
     },
     {
       "id": "tt48285345",
@@ -199,7 +199,7 @@
       "id": "tt41153966",
       "type": "series",
       "name": "Shuiro no Kamen Part 2",
-      "poster": "https://cdn.myanimelist.net/images/anime/1360/156303l.webp",
+      "poster": "https://cdn.myanimelist.net/images/anime/1360/156303l.jpg",
       "description": "Genres: Action, Fantasy, Seinen\nPart two of Shuiro no Kamen."
     },
     {
@@ -237,7 +237,7 @@
       "id": "tt50584471",
       "type": "series",
       "name": "Kuru Hi mo Neko Me~waku",
-      "poster": "https://cdn.myanimelist.net/images/anime/1075/161477l.jpg",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220722-k5wYFdaS7oGK.jpg",
       "description": "Genres: Comedy\nYuriko Murakami is a college student who is repeatedly summoned by evolved bipedal cats living in the future. Having inherited human culture, the cats adore Yuriko and look to her for guidance, but their strange requests lead to a series of peculiar daily encounters.\n\n(Source: MAL News)"
     }
   ]
