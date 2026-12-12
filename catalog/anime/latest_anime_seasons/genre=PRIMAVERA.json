@@ -39,6 +39,13 @@
       "description": "Genres: Comedy, Romance, School, Shounen\nThird season of Boku no Kokoro no Yabai Yatsu."
     },
     {
+      "id": "kitsu:49409",
+      "type": "series",
+      "name": "Nozomanu Fushi no Boukensha 2nd Season",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185543-p4mCVhzEn8Gd.jpg",
+      "description": "Genres: Action, Adventure, Fantasy\nSecond season of Nozomanu Fushi no Boukensha."
+    },
+    {
       "id": "kitsu:49325",
       "type": "series",
       "name": "Yuru Camp△ SEASON 4",
@@ -210,12 +217,12 @@
       "description": "Genres: Action\nIn the near-future city of New Dawn, ruled by the powerful Horizon Corporation, 16-year-old Kelly becomes entangled in the experimental \"Project Bloom\" and awakens \"Limit Break\", an extraordinary ability capable of unlocking anything that has been sealed away.\n\nAs fragments of her past begin to resurface, Kelly joins newfound allies to uncover the conspiracy surrounding Horizon Corporation and confront the forces threatening the future of New Dawn.\n\nWhat fate lies ahead?\n\n(Source: Garena)"
     },
     {
-      "id": "tt39123115",
+      "id": "tt53331930",
       "type": "movie",
       "name": "Meitantei Conan: Futari no Sherlock",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220599-4VpQYfxUmCSr.jpg",
       "behaviorHints": {
-        "defaultVideoId": "tt39123115"
+        "defaultVideoId": "tt53331930"
       },
       "description": "Genres: Detective, Mystery, Shounen\nThirtieth Meitantei Conan movie."
     },
