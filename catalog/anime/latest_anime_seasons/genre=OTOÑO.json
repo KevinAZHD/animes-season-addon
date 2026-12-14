@@ -29,13 +29,6 @@
       "description": "Genres: Action, Adventure, Fantasy, Isekai, Reincarnation\nSecond season of Tensei shitara Ken deshita."
     },
     {
-      "id": "kitsu:49752",
-      "type": "series",
-      "name": "Ao no Hako Season 2",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
-      "description": "Genres: Romance, School, Shounen, Sports, Team Sports\nSecond season of Ao no Hako."
-    },
-    {
       "id": "kitsu:50471",
       "type": "series",
       "name": "Hotaru no Yomeiri",
@@ -43,11 +36,11 @@
       "description": "Genres: Historical, Romance\nRaised in an affluent family, Satoko Kirigaya leads a peaceful and happy life despite her heart condition. Though she wants to fulfil her loving father's wish for her to get married, Satoko fears that any marriage proposals she receives will eventually be withdrawn once the prospective grooms' families find out about her illness. However, these concerns quickly become irrelevant when Satoko is abducted and taken to an island known for its lawlessness.\n\nImprisoned and awaiting execution, Satoko finds solace in Shinpei Gotou, the man who was supposed to take her life. Against all odds, Shinpei accepts Satoko's marriage proposal and saves her from hordes of assassins. While Satoko only proposed to Shinpei to save her own life, as she starts to discover his true character, she may realize that he is exactly the man she has been waiting for.\n\n[Written by MAL Rewrite]"
     },
     {
-      "id": "kitsu:49877",
+      "id": "kitsu:49752",
       "type": "series",
-      "name": "Seitokai ni mo Ana wa Aru!",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191656-xFHtxM8SUTdU.png",
-      "description": "Genres: Comedy, Ecchi, School, Shounen\nUme Mizunoe is a literary prodigy: he consistently earns perfect scores and even wins awards in Japanese literature. Unfortunately for him, he is utterly incompetent when it comes to mathematics and science. To improve Ume's academic record and increase his chances of receiving a favorable recommendation in the future, his homeroom teacher, Satomi Hiratsuka, throws him into the student council as its new secretary.\n\nMuch to Ume's surprise, each and every member of the student council seems to have their screws loose! The president is a closet pervert, the treasurer is feared for her intimidating presence, the public relations officer is a troublemaker who loves getting under people's skin, and the general affairs officer is a tiny, catlike girl. Nevertheless, Ume gradually finds an odd sense of belonging among these questionable misfits, making every new shenanigan unforgettable.\n\n[Written by MAL Rewrite]"
+      "name": "Ao no Hako Season 2",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
+      "description": "Genres: Romance, School, Shounen, Sports, Team Sports\nSecond season of Ao no Hako."
     },
     {
       "id": "kitsu:50743",
@@ -55,6 +48,13 @@
       "name": "Tempal: Item no Chikara",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212888-NhyvqPt5aIuJ.jpg",
       "description": "Genres: Action, Fantasy, Video Game\nShin Youngwoo (a.k.a. Grid), an unlucky man in life and a low-level player in the popular VR game \"Satisfy,\" finds a powerful item that earns him a rare legendary class title: \"Pagma's Successor.\" He's now a skilled blacksmith who can forge unique weapons and equip the game's most powerful gear. Grid resolves to use his new abilities to achieve fame and fortune, but as his very existence begins to stir up trouble in Satisfy, he realizes that life as a legend may be more than he bargained for...\n\n(Source: Tapas Media)"
+    },
+    {
+      "id": "kitsu:49877",
+      "type": "series",
+      "name": "Seitokai ni mo Ana wa Aru!",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191656-xFHtxM8SUTdU.png",
+      "description": "Genres: Comedy, Ecchi, School, Shounen\nUme Mizunoe is a literary prodigy: he consistently earns perfect scores and even wins awards in Japanese literature. Unfortunately for him, he is utterly incompetent when it comes to mathematics and science. To improve Ume's academic record and increase his chances of receiving a favorable recommendation in the future, his homeroom teacher, Satomi Hiratsuka, throws him into the student council as its new secretary.\n\nMuch to Ume's surprise, each and every member of the student council seems to have their screws loose! The president is a closet pervert, the treasurer is feared for her intimidating presence, the public relations officer is a troublemaker who loves getting under people's skin, and the general affairs officer is a tiny, catlike girl. Nevertheless, Ume gradually finds an odd sense of belonging among these questionable misfits, making every new shenanigan unforgettable.\n\n[Written by MAL Rewrite]"
     },
     {
       "id": "kitsu:48960",
@@ -88,6 +88,13 @@
       "description": "Genres: Adventure, Drama, Fantasy, Gore, Mystery, Sci-Fi\nSequel to Made in Abyss: Retsujitsu no Ougonkyou."
     },
     {
+      "id": "kitsu:50520",
+      "type": "series",
+      "name": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207191-VgkIzfH92WoZ.jpg",
+      "description": "Genres: Fantasy, Josei, Romance\nDeep within the forest, a cozy and rather cluttered cottage sits on the lakeshore, housing a mysterious, feared witch. In truth, she is a lovely young woman named Rose, who has learned the art of potion-making from her wise grandmother. Rose cherishes her tucked-away life, yet there is a longing in her heart—for a handsome knight she once saw, Sir Harij Azm.\n\nFor four years, Rose's feelings for Harij have lingered, but she can never act on them; witches live outside of human affairs and belong to no country or man. So, when Harij suddenly appears on her doorstep looking for a love potion, Rose is both surprised and heartbroken. Although another woman has captured the noble knight's heart, Rose decides to help him. But before crafting the potion, Rose sends Harij on a series of ridiculous quests for each ingredient, hoping to delay the inevitable and savor their fleeting time together.\n\n[Written by MAL Rewrite]"
+    },
+    {
       "id": "kitsu:50842",
       "type": "movie",
       "name": "Kusuriya no Hitorigoto: Bouhi no Hihou",
@@ -98,13 +105,6 @@
       "description": "Genres: Drama, Historical, Medical, Mystery\nOriginal Kusuriya no Hitorigoto movie."
     },
     {
-      "id": "kitsu:50520",
-      "type": "series",
-      "name": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207191-VgkIzfH92WoZ.jpg",
-      "description": "Genres: Fantasy, Josei, Romance\nDeep within the forest, a cozy and rather cluttered cottage sits on the lakeshore, housing a mysterious, feared witch. In truth, she is a lovely young woman named Rose, who has learned the art of potion-making from her wise grandmother. Rose cherishes her tucked-away life, yet there is a longing in her heart—for a handsome knight she once saw, Sir Harij Azm.\n\nFor four years, Rose's feelings for Harij have lingered, but she can never act on them; witches live outside of human affairs and belong to no country or man. So, when Harij suddenly appears on her doorstep looking for a love potion, Rose is both surprised and heartbroken. Although another woman has captured the noble knight's heart, Rose decides to help him. But before crafting the potion, Rose sends Harij on a series of ridiculous quests for each ingredient, hoping to delay the inevitable and savor their fleeting time together.\n\n[Written by MAL Rewrite]"
-    },
-    {
       "id": "kitsu:46275",
       "type": "series",
       "name": "Tantei wa Mou, Shindeiru. Season 2",
@@ -112,18 +112,18 @@
       "description": "Genres: Comedy, Detective, Mystery, Romance\nSecond season of Tantei wa Mou, Shindeiru."
     },
     {
-      "id": "kitsu:48397",
-      "type": "series",
-      "name": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172192-W7P5xEUaxF3y.jpg",
-      "description": "Genres: Action, Fantasy, School, Time Travel\nSecond season of Kikansha no Mahou wa Tokubetsu desu.\n"
-    },
-    {
       "id": "kitsu:49437",
       "type": "series",
       "name": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185756-xPCl0RyQ7fXD.jpg",
       "description": "Genres: Adventure, Fantasy, Isekai, Reincarnation\nThird season of Tensei Kizoku, Kantei Skill de Nariagaru."
+    },
+    {
+      "id": "kitsu:48397",
+      "type": "series",
+      "name": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172192-W7P5xEUaxF3y.jpg",
+      "description": "Genres: Action, Fantasy, School, Time Travel\nSecond season of Kikansha no Mahou wa Tokubetsu desu.\n"
     },
     {
       "id": "kitsu:50192",
@@ -188,18 +188,18 @@
       "description": "Genres: Action, Fantasy, Military\nRising from the ashes, a fallen noblewoman stands to save humanity!\n\nAfter the Demon King's defeat, Countess Romelia's world is shattered when Prince Henri, her fiancé, publicly breaks off their engagement, dismissing her as \"useless\" alongside his new allies: Saint Elizabeth, the sage Ekaterina, and the swordswoman Lu Hime. What they don't realize is that Romelia possesses a secret power called \"Grace,\" which brings her extraordinary luck. Left abandoned and humiliated, Romelia refuses to give up. With her homeland still under siege by the remnants of the demon army and her people enslaved, she embarks on a desperate mission to save them.\n\nFacing overwhelming challenges—no army, no healers, no funds, and only inexperienced recruits—Romelia uses her wit and determination to turn the odds in her favor. She seizes fortresses from local lords to build her forces, negotiates with the church for healing, secures funds from merchants, and has her soldiers gain experience through monster hunting. Against all expectations, Romelia rises from the ashes, leading her loyal followers in a daring campaign to rescue her people and prove her worth.\n\n(Source: MAL News)"
     },
     {
-      "id": "kitsu:51018",
-      "type": "series",
-      "name": "Tougen Anki: Nikko・Kegon no Taki-hen",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204650-cAQOzQ84Lwk8.png",
-      "description": "Genres: Action, Fantasy, Mythology, Shounen\nSequel of Tougen Anki."
-    },
-    {
       "id": "kitsu:50993",
       "type": "series",
       "name": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202250-mpm2cvr92Au2.jpg",
       "description": "Genres: Action, Fantasy\nLent is part of the up-and-coming party known as the \"Skypiercers,\" and thanks to his unique Gift, he can loan massive amounts of magic to others. No MP? No problem with Lent around! Except, now that his companions have become formidable heroes (thanks to his skill), his usefulness is questioned. Kicked out of the group, Lent is furious...until he discovers a hidden power to his Gift. Now, with his adorably devious fairy partner, he's going to claw back every last scrap of magic from his former party—with interest!\n\n(Source: Seven Seas Entertainment)"
+    },
+    {
+      "id": "kitsu:51018",
+      "type": "series",
+      "name": "Tougen Anki: Nikko・Kegon no Taki-hen",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204650-cAQOzQ84Lwk8.png",
+      "description": "Genres: Action, Fantasy, Mythology, Shounen\nSequel of Tougen Anki."
     },
     {
       "id": "kitsu:51012",
@@ -237,6 +237,13 @@
       "description": "Genres: Adult Cast, Psychological, Seinen\nWhen middle school student, Fukuga Kurumi's mother commits suicide after losing 20 million yen in FX trading (Foreign Exchange trading), she vows to recoup the money her mother lost \"I'll easily get that much back!\"\n\nNow, when she is a university student she makes her long-awaited debut in FX trading, unaware that the world she just entered could turn from heaven to hell in the blink of an eye.\n\nThis is a cute and slightly dangerous story as it explains technical terms by thrilling market fluctuations as the chart drives up and down, which becomes more heated with the entry of quirky FX warriors: Yasuko Takane, Mochiko Kogane, and Mebuki Yamashi. Can Kurumi and her friends survive this world with unstoppable heartbeat moments and unrealized losses!?\n\n(Source: MAL News)"
     },
     {
+      "id": "kitsu:51011",
+      "type": "series",
+      "name": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
+      "description": "Genres: Fantasy, Isekai, Romance\nHigh school student and video game-lover Makoto Takatsuki dies in an accident and awakens in another world beside his classmates. However, he gains no cheat-like abilities, so he decides to become a \"Magic Apprentice.\"\n\nThen Noa, a minor goddess, appears before him. After she pleads and begs him, he decides to become her first believer. The weakest boy in the class becomes the strongest alongside the minor goddess in this another world fantasy!\n\n(Source: Overlap, translated)"
+    },
+    {
       "id": "kitsu:48651",
       "type": "series",
       "name": "Sasaki to Pii-chan Season 2",
@@ -249,13 +256,6 @@
       "name": "Toaru Anbu no ITEM",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186742-v7yfbefc8fuO.png",
       "description": "Genres: Action, Fantasy, Sci-Fi, Super Power, Urban Fantasy\nIn Academy City, where supernatural abilities are part of everyday science, the city's peace is upheld by an unseen force—the dark side. Among the covert operatives is ITEM, a four-member elite unit. With Rikou Takitsubo's tracking abilities, Frenda Seivelun's explosive expertise, Saiai Kinuhata's impenetrable defense, and Shizuri Mugino's overwhelming power as one of Academy City's seven Level 5 espers, they navigate the city's underbelly, taking on secret missions that never make the headlines.\n\nAs their latest assignment unfolds, the team moves with precision, unaware that their actions are setting the stage for a tragedy that will test their bonds of trust, friendship, and survival in the unforgiving darkness of Academy City.\n\n(Source: MAL News)"
-    },
-    {
-      "id": "kitsu:51011",
-      "type": "series",
-      "name": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
-      "description": "Genres: Fantasy, Isekai, Romance\nHigh school student and video game-lover Makoto Takatsuki dies in an accident and awakens in another world beside his classmates. However, he gains no cheat-like abilities, so he decides to become a \"Magic Apprentice.\"\n\nThen Noa, a minor goddess, appears before him. After she pleads and begs him, he decides to become her first believer. The weakest boy in the class becomes the strongest alongside the minor goddess in this another world fantasy!\n\n(Source: Overlap, translated)"
     },
     {
       "id": "kitsu:50697",
