@@ -123,6 +123,13 @@
       "description": "Genres: Drama, Mecha, Sci-Fi, Super Power\nIn 606 D.E. (Divine Era), citizens of the Roman Empire are suffering from Emperor Phokas' oppressive policies and endless wars against neighboring countries. One day, Aspal, a slave boy living in Neapolis, the empire's capital, meets a mysterious lady named Zoé, who lives only as a severed head. The encounter between Aspal and Zoé raises the curtain on a new story.\n\n(Source: Official Site)"
     },
     {
+      "id": "kitsu:50050",
+      "type": "series",
+      "name": "Hirayasumi",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196333-HRmwgn8j8tvi.jpg",
+      "description": "Genres: Adult Cast, Seinen, Slice of Life\nLiving in Asagaya, 29-year-old Hiroto Ikuta spends his days working at his part-time job and chatting with the locals. He likes visiting Hanae Wada most, a grumpy yet kind elderly woman whom Hiroto calls \"Granny.\" Hiroto's time with Granny is sadly cut short when she passes away from a heart attack. To his surprise, Hiroto inherits Granny's house as she never married or had children.\n\nThree months later, 18-year-old Natsumi Kobayashi moves from her hometown to attend art school. With nowhere else to go, she stays with her cousin Hiroto, whom she has not seen in years. Despite their opposing personalities, the pair begin living under the same roof as they struggle through their seemingly mundane lives.\n\n[Written by MAL Rewrite]"
+    },
+    {
       "id": "kitsu:49845",
       "type": "movie",
       "name": "Date A Live F Last Date",
@@ -131,13 +138,6 @@
         "defaultVideoId": "kitsu:49845"
       },
       "description": "Genres: Action, Fantasy, Harem, Romance, School, Sci-Fi, Urban Fantasy"
-    },
-    {
-      "id": "kitsu:50050",
-      "type": "series",
-      "name": "Hirayasumi",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196333-HRmwgn8j8tvi.jpg",
-      "description": "Genres: Adult Cast, Seinen, Slice of Life\nLiving in Asagaya, 29-year-old Hiroto Ikuta spends his days working at his part-time job and chatting with the locals. He likes visiting Hanae Wada most, a grumpy yet kind elderly woman whom Hiroto calls \"Granny.\" Hiroto's time with Granny is sadly cut short when she passes away from a heart attack. To his surprise, Hiroto inherits Granny's house as she never married or had children.\n\nThree months later, 18-year-old Natsumi Kobayashi moves from her hometown to attend art school. With nowhere else to go, she stays with her cousin Hiroto, whom she has not seen in years. Despite their opposing personalities, the pair begin living under the same roof as they struggle through their seemingly mundane lives.\n\n[Written by MAL Rewrite]"
     },
     {
       "id": "kitsu:50772",
@@ -161,6 +161,13 @@
       "description": "Genres: Action, Adventure, Historical, Seinen\nAlexander the Great is a name known around the world as belonging to one of the greatest military commanders in history. But due to the grandeur of his name and enormity of his achievements, his right-hand man Eumenes remains a lesser-known historical figure. Eumenes led a turbulent life, overcoming numerous struggles and traveling great distances to meet and befriend many of the most influential names of his time.\n\nOne does not become the right hand of Alexander the Great by mere birth. Eumenes fought for his position with fierce talent, intellect, and confidence. This is his story.\n\n[Written by MAL Rewrite]"
     },
     {
+      "id": "kitsu:50693",
+      "type": "series",
+      "name": "Bless",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208766-FIvJRb63ztBJ.jpg",
+      "description": "Genres: Drama, Shounen, Visual Arts\nIn a boisterous classroom, 15-year-old Aia Udagawa's thoughts are far from the topic at hand. While his classmates select him as a model for the Aoi Festival Artist Contest due to his past modeling experience, Udagawa watches Jun Sumisaki, a tall and awkward girl who seems embarrassed about her unique freckles and impressive height. They are paired as model and stylist—but Udagawa defeatedly mourns his abandoned dream of becoming a makeup artist.\n\nUdagawa has long convinced himself he has no talent, and Sumisaki lacks the confidence to hold her head high and flaunt her stunning features. Even so, Sumisaki proposes that they switch: Udagawa will have all creative freedom, and she will boldly strut the runway like her mother once taught her. Notable figures from the glamor industry will be watching, but it may prove to be the push Udagawa needs to return to the fashion and beauty scene and conquer it alongside his favorite model.\n\n[Written by MAL Rewrite]"
+    },
+    {
       "id": "kitsu:50639",
       "type": "series",
       "name": "Golden Kamuy: Saishuushou - Bousou Ressha-hen",
@@ -173,13 +180,6 @@
       "name": "The Fable 2nd Season",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210199-THddm86dG5PI.jpg",
       "description": "Genres: Adult Cast, Comedy, Organized Crime, Seinen, Suspense\nSecond season of The Fable."
-    },
-    {
-      "id": "kitsu:50693",
-      "type": "series",
-      "name": "Bless",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208766-FIvJRb63ztBJ.jpg",
-      "description": "Genres: Drama, Shounen, Visual Arts\nIn a boisterous classroom, 15-year-old Aia Udagawa's thoughts are far from the topic at hand. While his classmates select him as a model for the Aoi Festival Artist Contest due to his past modeling experience, Udagawa watches Jun Sumisaki, a tall and awkward girl who seems embarrassed about her unique freckles and impressive height. They are paired as model and stylist—but Udagawa defeatedly mourns his abandoned dream of becoming a makeup artist.\n\nUdagawa has long convinced himself he has no talent, and Sumisaki lacks the confidence to hold her head high and flaunt her stunning features. Even so, Sumisaki proposes that they switch: Udagawa will have all creative freedom, and she will boldly strut the runway like her mother once taught her. Notable figures from the glamor industry will be watching, but it may prove to be the push Udagawa needs to return to the fashion and beauty scene and conquer it alongside his favorite model.\n\n[Written by MAL Rewrite]"
     },
     {
       "id": "kitsu:50725",
@@ -248,18 +248,18 @@
       "description": "Genres: Drama, Historical, Samurai\nSet in June of 1863, the story follows a man with no memory who is brought to the Mibu Roushigumi headquarters in Kyoto. Taken in by vice-commander Souji Okita, he is given the name Jinsuke Tachikawa and begins life as a member of the group. As the Mibu Roushigumi—later known as the Shinsengumi—gain prominence amid the turmoil of the late Edo period, Jinsuke and his comrades are swept up in the era's upheaval. When Jinsuke finally regains all his memories, the world around him is forever changed.\n\n(Source: MAL News)"
     },
     {
-      "id": "kitsu:49753",
-      "type": "series",
-      "name": "BanG Dream! MyGO!!!!! // Ave Mujica",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189121-crIK004K2ZA0.png",
-      "description": "Genres: Drama, Music\nSequel to BanG Dream! Ave Mujica and BanG Dream! It's MyGO!!!!!."
-    },
-    {
       "id": "kitsu:51225",
       "type": "series",
       "name": "Matsurika Kanriden",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199590-bqlV0VQajBkN.jpg",
       "description": "Genres: Drama, Fantasy, Historical, Romance, Shoujo\nMatsurika, a lady-in-waiting in the imperial palace, has a special talent—an excellent memory. One day, she is asked to act as a practice partner for a nobleman's arranged meeting, only to discover that her partner is none other than Emperor Hakuyou himself, who wished to try a matchmaking meeting. Impressed by her skill, the emperor unexpectedly tells her to \"go pass the imperial examination first.\" Thus begins the tale of a girl singled out by the emperor in this Chinese-style Cinderella story.\n\n(Source: MAL News)"
+    },
+    {
+      "id": "kitsu:49753",
+      "type": "series",
+      "name": "BanG Dream! MyGO!!!!! // Ave Mujica",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189121-crIK004K2ZA0.png",
+      "description": "Genres: Drama, Music\nSequel to BanG Dream! Ave Mujica and BanG Dream! It's MyGO!!!!!."
     },
     {
       "id": "kitsu:51220",
@@ -283,6 +283,13 @@
       "description": "Genres: Fantasy\nSecond season of Neko to Ryuu."
     },
     {
+      "id": "tt37968925",
+      "type": "series",
+      "name": "SEKIRO: NO DEFEAT",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197620-COEsbB1otIdR.png",
+      "description": "Genres: Action, Historical, Samurai\nThe time is Sengoku.\n\nJapan is fractured into many independent nations entangled in ceaseless war. At the center lies Ashina, a land of sacred earth and ancient mystery. Two decades after Sword Saint Isshin Ashina reclaimed the region in a brutal coup, a new threat emerges from within: The Interior Ministry. Desperate to protect his homeland, Isshin's grandson Genichiro turns to forbidden powers. The only hope lies in a kidnapped boy — the Divine Heir — and his silent protector: a loyal shinobi known only as Sekiro.\n\nThis is the story of a lord and his retainer — and their quest to restore balance to a nation on the edge.\n\n(Source: Crunchyroll)"
+    },
+    {
       "id": "kitsu:51215",
       "type": "series",
       "name": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
@@ -297,13 +304,6 @@
       "description": "Genres: Action, Fantasy, Isekai, Reincarnation\nBard Cornelius: the son of a nobleman of Mauricia, an empire located in a parallel universe. But Bard is no ordinary boy—he's got three souls packed into one body! Aside from his own consciousness, he's got Oka Sanai, a miserly samurai, and Masaharu Oka, a high school otaku who loves animal ears. With his extra knowledge of military tactics and business acumen, Bard's ready to cheat his way to the top!\n\n(Source: One Peace Books)"
     },
     {
-      "id": "tt37968925",
-      "type": "series",
-      "name": "SEKIRO: NO DEFEAT",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197620-COEsbB1otIdR.png",
-      "description": "Genres: Action, Historical, Samurai\nThe time is Sengoku.\n\nJapan is fractured into many independent nations entangled in ceaseless war. At the center lies Ashina, a land of sacred earth and ancient mystery. Two decades after Sword Saint Isshin Ashina reclaimed the region in a brutal coup, a new threat emerges from within: The Interior Ministry. Desperate to protect his homeland, Isshin's grandson Genichiro turns to forbidden powers. The only hope lies in a kidnapped boy — the Divine Heir — and his silent protector: a loyal shinobi known only as Sekiro.\n\nThis is the story of a lord and his retainer — and their quest to restore balance to a nation on the edge.\n\n(Source: Crunchyroll)"
-    },
-    {
       "id": "kitsu:51221",
       "type": "series",
       "name": "Kizuguchi to Houtai",
@@ -311,18 +311,18 @@
       "description": "Genres: Comedy, Organized Crime, Romance\nKiritani, the vice-leader of the Kurotorikai yakuza group, is assigned to be the caretaker for Riyo Washizu, the daughter of the Washizugumi organization's grand chairman.\n\nAlthough Kiritani initially thinks this task will be easy because Riyo appears obedient, Kiritani later discovers that Riyo has a specific fetish called 'Yowaraa.' This fetish makes Riyo feel aroused whenever she sees someone strong or tough become weak and helpless. The story focuses on the romantic comedy relationship between the young yakuza lady and her caretaker.\n\n(Source: MAL News)"
     },
     {
-      "id": "kitsu:50191",
-      "type": "series",
-      "name": "Shin Samurai-den YAIBA 2",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199337-ZGs9fsoxYT6N.jpg",
-      "description": "Genres: Action, Adventure, Samurai, Shounen\nSecond season of Shin Samurai-den Yaiba."
-    },
-    {
       "id": "kitsu:51201",
       "type": "series",
       "name": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205430-IHRAUif90fki.png",
       "description": "Genres: Action, Adventure, Fantasy\nDouglas, once known as a legendary enhancement spellcaster, is now little more than your average, weak old man. On top of that, he was kicked out of the hero party, and eventually had his adventurer's license revoked... And that's how he ended up a vagabond, wandering aimlessly. After an encounter with Rabi, a cursed little girl, a new adventure begins...\n\n(Source: Square Enix)"
+    },
+    {
+      "id": "kitsu:50191",
+      "type": "series",
+      "name": "Shin Samurai-den YAIBA 2",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199337-ZGs9fsoxYT6N.jpg",
+      "description": "Genres: Action, Adventure, Samurai, Shounen\nSecond season of Shin Samurai-den Yaiba."
     },
     {
       "id": "kitsu:50682",
@@ -339,18 +339,18 @@
       "description": "Genres: Comedy, Fantasy, Romance\n\"You are not the real saint; you're nothing but a fake!\"\n\nI, Eliane, am suddenly exiled. Not only that, my engagement was also annulled by Claude, who was both my fiancé and the first prince of my country. Claude claims that Leticia is the \"real saint,\" but I know from the beginning, she is the woman he has been cheating on me with. So here I am, sharing his wish to cancel our engagement.\n\nBut is exiling me truly a wise decision, I wonder? Exiling this me, the actual \"real saint\" who has been setting up barriers and supporting this kingdom from shadows? Maybe, just maybe, dragons and archdemons will invade my kingdom starting from tomorrow. Who knows—not like it's any of my business anymore. I have abandoned my own country and have thus decided to have a peaceful life. Meanwhile, the kingdom, which has lost its true saint, is on the path to ruin.\n\n(Source: Shousetsuka ni Narou, translated)"
     },
     {
-      "id": "kitsu:50644",
-      "type": "series",
-      "name": "Love Live! Hasunosora Jogakuin School Idol Club",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210157-imNeWrCSUsez.jpg",
-      "description": "Genres: Idols (Female), Music, School, Slice of Life\nA TV anime for Love Live! Hasunosora Jogakuin School Idol Club."
-    },
-    {
       "id": "kitsu:50609",
       "type": "series",
       "name": "Game Sekai Tensei <Dankatsu>: Gamer wa [Dungeon Shuukatsu no Susume] wo <Hajime kara> Play Suru",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209224-Q3pJqC9NA66l.jpg",
       "description": "Genres: Action, Fantasy, Isekai, Reincarnation\nAfter finding himself reincarnated as the protagonist of the god-tier game \"Dungeon Job Hunting Recommendation\", aka \"DanKatsu\", Zephyrus is far from intimidated. Instead, he's absolutely thrilled! As a seasoned gamer who knows every nook and cranny of this world, he now has the chance to live within a massive system featuring an unprecedented 1,021 playable classes and over 400 different endings.\n\nArmed with an encyclopedic knowledge of the game's mechanics, Zephyrus wastes no time enrolling in the Labyrinth Academy, the central stage where the real adventure begins. He has his sights set on a single goal: securing the fabled \"Hero\" class. Alongside his childhood friend, whom he guides toward the Alchemist path, Zephyrus is ready to sweep up rare loot and power-level at a breakneck pace!\n\n(Source: MAL News)"
+    },
+    {
+      "id": "kitsu:50644",
+      "type": "series",
+      "name": "Love Live! Hasunosora Jogakuin School Idol Club",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210157-imNeWrCSUsez.jpg",
+      "description": "Genres: Idols (Female), Music, School, Slice of Life\nA TV anime for Love Live! Hasunosora Jogakuin School Idol Club."
     },
     {
       "id": "kitsu:51208",
