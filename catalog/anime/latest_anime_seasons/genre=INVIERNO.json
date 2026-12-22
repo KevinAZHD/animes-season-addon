@@ -113,6 +113,13 @@
       "description": "Genres: Action, Adventure, Fantasy, Isekai, Reincarnation\nSixteen-year-old Yukito Kirihara lives with his 14-year-old sister Sana, who he treasures more than anyone else. But when an ogre shows up outside of his window looking for Sana (a shocking event in its own right), Yukito leaps to save her—and is killed. He's offered the promise of reincarnation by a mysterious woman, who gives him a character sheet in a mysterious book. But when Yukito sees Sana in there, too, he sets off to find her, and save them both—even if he only has 1 hp with which to do it!\n\n(Source: Kodansha USA)"
     },
     {
+      "id": "kitsu:50050",
+      "type": "series",
+      "name": "Hirayasumi",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196333-HRmwgn8j8tvi.jpg",
+      "description": "Genres: Adult Cast, Seinen, Slice of Life\nLiving in Asagaya, 29-year-old Hiroto Ikuta spends his days working at his part-time job and chatting with the locals. He likes visiting Hanae Wada most, a grumpy yet kind elderly woman whom Hiroto calls \"Granny.\" Hiroto's time with Granny is sadly cut short when she passes away from a heart attack. To his surprise, Hiroto inherits Granny's house as she never married or had children.\n\nThree months later, 18-year-old Natsumi Kobayashi moves from her hometown to attend art school. With nowhere else to go, she stays with her cousin Hiroto, whom she has not seen in years. Despite their opposing personalities, the pair begin living under the same roof as they struggle through their seemingly mundane lives.\n\n[Written by MAL Rewrite]"
+    },
+    {
       "id": "kitsu:50386",
       "type": "movie",
       "name": "Code Geass: Hoshi Oi no Aspal",
@@ -121,13 +128,6 @@
         "defaultVideoId": "kitsu:50386"
       },
       "description": "Genres: Drama, Mecha, Sci-Fi, Super Power\nIn 606 D.E. (Divine Era), citizens of the Roman Empire are suffering from Emperor Phokas' oppressive policies and endless wars against neighboring countries. One day, Aspal, a slave boy living in Neapolis, the empire's capital, meets a mysterious lady named Zoé, who lives only as a severed head. The encounter between Aspal and Zoé raises the curtain on a new story.\n\n(Source: Official Site)"
-    },
-    {
-      "id": "kitsu:50050",
-      "type": "series",
-      "name": "Hirayasumi",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196333-HRmwgn8j8tvi.jpg",
-      "description": "Genres: Adult Cast, Seinen, Slice of Life\nLiving in Asagaya, 29-year-old Hiroto Ikuta spends his days working at his part-time job and chatting with the locals. He likes visiting Hanae Wada most, a grumpy yet kind elderly woman whom Hiroto calls \"Granny.\" Hiroto's time with Granny is sadly cut short when she passes away from a heart attack. To his surprise, Hiroto inherits Granny's house as she never married or had children.\n\nThree months later, 18-year-old Natsumi Kobayashi moves from her hometown to attend art school. With nowhere else to go, she stays with her cousin Hiroto, whom she has not seen in years. Despite their opposing personalities, the pair begin living under the same roof as they struggle through their seemingly mundane lives.\n\n[Written by MAL Rewrite]"
     },
     {
       "id": "kitsu:49845",
@@ -223,7 +223,7 @@
       "id": "kitsu:51223",
       "type": "series",
       "name": "Zatsuyou Fuyojutsu-shi ga Jibun no Saikyou ni Kizuku Made",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209661-RHN7Jp3VPdFV.jpg",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209661-zEjpDrMrMWw7.png",
       "description": "Genres: Action, Fantasy\nWim Strauss is a \"granting caster\"—a support mage who can increase the strength of his allies through the power of his spells. It's a useful talent, but since it can't be used directly in battle, it gets zero respect from the other members of his party. As far as they're concerned, support magic is dead weight. It isn't long before they toss him out on his ear, leaving Wim to wonder if his career as an adventurer is over.\n\nLucky for Wim, he has one big chance: his childhood friend Heidemarie is able to get him an audition with her elite A-rank party, Nachtlibelle. The two of them know his magic is good for more than just menial backup, but now he'll have to prove it. It's time to show the world that support mages can do more than just stand on the back lines!\n\n(Source: Seven Seas Entertainment)"
     },
     {
@@ -262,6 +262,13 @@
       "description": "Genres: Adventure, Fantasy, Reincarnation, Vampire\nReincarnated as a vampire to a noble father and his shunned concubine, Mercedes Grunewald has always known that one day, her father will choose an heir that isn't her. But what will become of her family when that time comes? Her mother has no skills, their maid is old, and Mercedes is but a small child. How will they survive in the world on their own? Luckily, dungeon crawling is a job that anyone can do—even a child. To provide for her family, Mercedes begins training at the age of a kindergartener, and because she's from a nation of vampires, she fortunately has the potential to become strong. In her past life, she died unfulfilled, but that won't be her fate this time. In the dungeons, she's determined to find something that will make her moon full.\n\n(Source: J-Novel Club)"
     },
     {
+      "id": "tt37968925",
+      "type": "series",
+      "name": "SEKIRO: NO DEFEAT",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197620-COEsbB1otIdR.png",
+      "description": "Genres: Action, Historical, Samurai\nThe time is Sengoku.\n\nJapan is fractured into many independent nations entangled in ceaseless war. At the center lies Ashina, a land of sacred earth and ancient mystery. Two decades after Sword Saint Isshin Ashina reclaimed the region in a brutal coup, a new threat emerges from within: The Interior Ministry. Desperate to protect his homeland, Isshin's grandson Genichiro turns to forbidden powers. The only hope lies in a kidnapped boy — the Divine Heir — and his silent protector: a loyal shinobi known only as Sekiro.\n\nThis is the story of a lord and his retainer — and their quest to restore balance to a nation on the edge.\n\n(Source: Crunchyroll)"
+    },
+    {
       "id": "kitsu:49753",
       "type": "series",
       "name": "BanG Dream! MyGO!!!!! // Ave Mujica",
@@ -276,17 +283,10 @@
       "description": "Genres: Action, Adventure, Comedy, Fantasy, Shounen\nAfter the hero defeated the demon lord, the world is finally at peace... leaving the young Villager of Beginnerville in a bind! Without a demon lord to defeat, people have no need for potions and items...leaving Villager's item shop, The Nest, empty and lifeless. At this rate, Villager might have to close The Nest...! But then suddenly a mysterious girl appears and everything changes...\n\n(Source: Kodansha)"
     },
     {
-      "id": "tt37968925",
-      "type": "series",
-      "name": "SEKIRO: NO DEFEAT",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197620-COEsbB1otIdR.png",
-      "description": "Genres: Action, Historical, Samurai\nThe time is Sengoku.\n\nJapan is fractured into many independent nations entangled in ceaseless war. At the center lies Ashina, a land of sacred earth and ancient mystery. Two decades after Sword Saint Isshin Ashina reclaimed the region in a brutal coup, a new threat emerges from within: The Interior Ministry. Desperate to protect his homeland, Isshin's grandson Genichiro turns to forbidden powers. The only hope lies in a kidnapped boy — the Divine Heir — and his silent protector: a loyal shinobi known only as Sekiro.\n\nThis is the story of a lord and his retainer — and their quest to restore balance to a nation on the edge.\n\n(Source: Crunchyroll)"
-    },
-    {
       "id": "kitsu:51071",
       "type": "series",
       "name": "Neko to Ryuu 2nd Season",
-      "poster": "https://cdn.myanimelist.net/images/anime/1578/160151l.jpg",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-6mO4XKPf42rM.jpg",
       "description": "Genres: Fantasy\nSecond season of Neko to Ryuu."
     },
     {
