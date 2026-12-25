@@ -122,18 +122,18 @@
       "description": "Genres: Action, Fantasy, Military\nSecond part of Romelia Senki."
     },
     {
-      "id": "kitsu:50808",
-      "type": "series",
-      "name": "LONA",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213655-DVYMaIH4YtEV.jpg",
-      "description": "Genres: Sci-Fi\nA broken world in the not-so distant future. Humanity is facing a new incident.\n\n\"We're being attacked by humans who should be dead.\"\n\nThe government has decided to request a specialized organization to deal with this situation. The Laboratory of Optics and Neural Analysis, commonly known as \"LONA.\" Researcher Ao and her apprentice Sango will try to get to the bottom of the mystery by analyzing the brains of the dead.\n\nWhat do people think of, and what do they leave behind before they die? Countless memories engraved in the neural circuits. What did they see in those deep depths?\n\n(Source: Official Site)"
-    },
-    {
       "id": "tt15792808",
       "type": "series",
       "name": "Aoashi 2nd Season Part 2",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221350-hmQWMqWWKQdH.jpg",
       "description": "Genres: Seinen, Sports, Team Sports\nSecond part of Ao Ashi Season 2."
+    },
+    {
+      "id": "kitsu:50808",
+      "type": "series",
+      "name": "LONA",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213655-DVYMaIH4YtEV.jpg",
+      "description": "Genres: Sci-Fi\nA broken world in the not-so distant future. Humanity is facing a new incident.\n\n\"We're being attacked by humans who should be dead.\"\n\nThe government has decided to request a specialized organization to deal with this situation. The Laboratory of Optics and Neural Analysis, commonly known as \"LONA.\" Researcher Ao and her apprentice Sango will try to get to the bottom of the mystery by analyzing the brains of the dead.\n\nWhat do people think of, and what do they leave behind before they die? Countless memories engraved in the neural circuits. What did they see in those deep depths?\n\n(Source: Official Site)"
     },
     {
       "id": "tt52456269",
@@ -300,7 +300,7 @@
       "description": "Genres: Action, Fantasy, School\nThe Tsukuyomi Private Tamer Academy, established by the Four Great Noble Houses—the four chosen lineages possessing Crests that evolve Digimon—is a prestigious elite school where talented boys and girls hone their skills alongside their partner Digimon.\n\nThe mysterious transfer student Aochika Utsugi and his partner Digimon, Doppelmon, arrive at the academy. He enters the Knight Dorm, the weakest at the academy. Its members are Kasumi Shidare, who cannot evolve her partner despite being of noble lineage; Oboro Tsuji, who has a cold attitude and hides his true feelings; and the genius girl Yamame Yukishiro, who is bad at socializing.\n\nAochika and Doppelmon aim to become the top: \"the first star\" of Tsukuyomi Private Tamer Academy alongside their new companions, each with their own quirks. However, Aochika has his secrets. He possesses a fifth Crest that does not belong to any of the Four Great Noble Houses. He also made a certain precious promise with Doppelmon. Why do the \"Crests\" cause Digimon to evolve? What secrets do Aochika, Doppelmon, and the Academy hold?\n\n(Source: Official Site)"
     },
     {
-      "id": "tt43577911",
+      "id": "tt53580143",
       "type": "series",
       "name": "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221444-em65TZNnEBlp.jpg",
@@ -312,6 +312,20 @@
       "name": "Kuru Hi mo Neko Me~waku",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220722-k5wYFdaS7oGK.jpg",
       "description": "Genres: Comedy\nYuriko Murakami is a college student who is repeatedly summoned by evolved bipedal cats living in the future. Having inherited human culture, the cats adore Yuriko and look to her for guidance, but their strange requests lead to a series of peculiar daily encounters.\n\n(Source: MAL News)"
+    },
+    {
+      "id": "tt44733915",
+      "type": "series",
+      "name": "Chikyuu no Latair Season 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/1036/162310l.jpg",
+      "description": "Genres: Educational\nSecond season of Chikyuu no Latair."
+    },
+    {
+      "id": "tt53333343",
+      "type": "series",
+      "name": "Shinigami-san wa Yomei Hantoshi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1240/162326l.jpg",
+      "description": "Genres: Supernatural"
     }
   ]
 }
