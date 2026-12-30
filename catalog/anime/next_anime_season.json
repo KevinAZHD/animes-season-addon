@@ -43,14 +43,14 @@
       "description": "Genres: Adult Cast, Adventure, Drama, Romance, Supernatural\nSecond season of Ookami to Koushinryou: Merchant Meets the Wise Wolf."
     },
     {
-      "id": "kitsu:48322",
+      "id": "kitsu:13510",
       "type": "series",
       "name": "THE ONE PIECE",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171630-JDUHqR6V2prg.jpg",
       "description": "Genres: Action, Adventure, Fantasy, Shounen\nRemake of One Piece."
     },
     {
-      "id": "tt41095208",
+      "id": "kitsu:13510",
       "type": "series",
       "name": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209980-CTTwiweBKBS2.png",
@@ -140,6 +140,13 @@
       "description": "Genres: Action, Fantasy, Harem, Romance, School, Sci-Fi, Urban Fantasy"
     },
     {
+      "id": "kitsu:51168",
+      "type": "series",
+      "name": "Spirit Circle",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
+      "description": "Genres: Action, Adventure, Comedy, Drama, Reincarnation, Romance, Seinen, Supernatural\nFuuta Okeya, a 14-year-old student, can see ghosts and wears a bandage on his left cheek to hide his striking birthmark. One day, a girl with a scar on her forehead named Kouko Ishigami, accompanied by a ghost of a tall and friendly man, transfers into his class.\n\nFuuta quickly takes a liking to Kouko, wondering if it might be love at first sight. After waking up crying from a strange dream involving her, he feels a nostalgic connection to Kouko and becomes determined to befriend her. However, a chain of events forces Fuuta to reveal his birthmark to Kouko, to which she declares him to be the enemy of her life. A furious Kouko explains that the two are bound by reincarnation, and that Fuuta's birthmark is a curse she engraved on him in one of their past lives to recognize and eventually defeat him.\n\nKouko brings out a circular object made of flames known as the \"spirit circle\" and attacks Fuuta, pushing him off a flight of stairs. As he falls, Fuuta is thrown back into the insight of one of his previous lives.\n\n[Written by MAL Rewrite]"
+    },
+    {
       "id": "kitsu:50103",
       "type": "series",
       "name": "Kekkaishi no Ichirinka",
@@ -159,13 +166,6 @@
       "name": "Historié",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205130-oasZ91IQMhMN.jpg",
       "description": "Genres: Action, Adventure, Historical, Seinen\nAlexander the Great is a name known around the world as belonging to one of the greatest military commanders in history. But due to the grandeur of his name and enormity of his achievements, his right-hand man Eumenes remains a lesser-known historical figure. Eumenes led a turbulent life, overcoming numerous struggles and traveling great distances to meet and befriend many of the most influential names of his time.\n\nOne does not become the right hand of Alexander the Great by mere birth. Eumenes fought for his position with fierce talent, intellect, and confidence. This is his story.\n\n[Written by MAL Rewrite]"
-    },
-    {
-      "id": "kitsu:51168",
-      "type": "series",
-      "name": "Spirit Circle",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
-      "description": "Genres: Action, Adventure, Comedy, Drama, Reincarnation, Romance, Seinen, Supernatural\nFuuta Okeya, a 14-year-old student, can see ghosts and wears a bandage on his left cheek to hide his striking birthmark. One day, a girl with a scar on her forehead named Kouko Ishigami, accompanied by a ghost of a tall and friendly man, transfers into his class.\n\nFuuta quickly takes a liking to Kouko, wondering if it might be love at first sight. After waking up crying from a strange dream involving her, he feels a nostalgic connection to Kouko and becomes determined to befriend her. However, a chain of events forces Fuuta to reveal his birthmark to Kouko, to which she declares him to be the enemy of her life. A furious Kouko explains that the two are bound by reincarnation, and that Fuuta's birthmark is a curse she engraved on him in one of their past lives to recognize and eventually defeat him.\n\nKouko brings out a circular object made of flames known as the \"spirit circle\" and attacks Fuuta, pushing him off a flight of stairs. As he falls, Fuuta is thrown back into the insight of one of his previous lives.\n\n[Written by MAL Rewrite]"
     },
     {
       "id": "kitsu:50693",
@@ -196,7 +196,7 @@
       "description": "Genres: Action, Adult Cast, Adventure, Historical, Military, Seinen\nSequel to Golden Kamuy: Saishuushou."
     },
     {
-      "id": "tt37968925",
+      "id": "kitsu:41992",
       "type": "series",
       "name": "SEKIRO: NO DEFEAT",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197620-COEsbB1otIdR.png",
@@ -318,7 +318,7 @@
       "description": "Genres: Action, Adventure, Fantasy\nDouglas, once known as a legendary enhancement spellcaster, is now little more than your average, weak old man. On top of that, he was kicked out of the hero party, and eventually had his adventurer's license revoked... And that's how he ended up a vagabond, wandering aimlessly. After an encounter with Rabi, a cursed little girl, a new adventure begins...\n\n(Source: Square Enix)"
     },
     {
-      "id": "kitsu:50682",
+      "id": "kitsu:13510",
       "type": "series",
       "name": "Around 40 Kenja no Isekai Seikatsu Nikki",
       "poster": "https://cdn.myanimelist.net/images/anime/1225/161511l.jpg",
