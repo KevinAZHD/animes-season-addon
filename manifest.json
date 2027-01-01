@@ -1,6 +1,6 @@
 {
   "id": "animes-season-addon",
-  "version": "26.4.0",
+  "version": "27.1.0",
   "name": "Animes' Seasons",
   "description": "Catálogos de animes por temporadas actualizadas.",
   "logo": "https://kevinazhd.github.io/animes-season-addon/assets/logo.png",
@@ -21,10 +21,10 @@
         {
           "name": "genre",
           "options": [
-            "OTOÑO",
             "INVIERNO",
             "PRIMAVERA",
-            "VERANO"
+            "VERANO",
+            "OTOÑO"
           ],
           "isRequired": false
         }
@@ -45,5 +45,5 @@
     "tt",
     "kitsu"
   ],
-  "lastUpdatedAt": "2026-12-31T09:55:45.364Z"
+  "lastUpdatedAt": "2027-01-01T10:24:34.419Z"
 }

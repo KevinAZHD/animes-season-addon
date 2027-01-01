@@ -18,6 +18,13 @@
       "description": "Genres: Drama, Historical, Medical, Mystery\nSecond part of Kusuriya no Hitorigoto 3rd Season."
     },
     {
+      "id": "kitsu:50686",
+      "type": "series",
+      "name": "Kagurabachi",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211496-zBucCHCPFFgy.png",
+      "description": "Genres: Action, Fantasy, Gore, Shounen, Urban Fantasy\nEighteen years ago, during the Seitei War, Kunishige Rokuhira was the most renowned man in Japan. As a master swordsmith, he forged six enchanted blades, each imbued with a special power that secured the nation's victory. After the war, Kunishige retired to the mountains with his son, Chihiro, who began diligently learning the craft. Nearing his 15th birthday, the level-headed Chihiro resolved to one day succeed his father. However, his plans were derailed when he witnessed a group of powerful sorcerers kill his father and steal the sacred blades.\n\nThree years after the incident, Chihiro lives on with hatred in his heart and an intense desire for revenge. Wielding the Enten, the seventh and final enchanted blade Kunishige created in secret, Chihiro cuts down evildoers associated with the Hishaku—the organization he believes to be responsible for his father's death. Chihiro has yet to unlock the Enten's full potential or perfect his swordsmanship, but he will stop at nothing to retrieve the stolen katanas, avenge his father, and honor the legacy he left behind.\n\n[Written by MAL Rewrite]"
+    },
+    {
       "id": "kitsu:48547",
       "type": "movie",
       "name": "Haikyuu!!: VS Chiisana Kyojin",
@@ -26,13 +33,6 @@
         "defaultVideoId": "kitsu:48547"
       },
       "description": "Genres: School, Shounen, Sports, Team Sports\nThe second Haikyuu!! Final movie."
-    },
-    {
-      "id": "kitsu:50686",
-      "type": "series",
-      "name": "Kagurabachi",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211496-zBucCHCPFFgy.png",
-      "description": "Genres: Action, Fantasy, Gore, Shounen, Urban Fantasy\nEighteen years ago, during the Seitei War, Kunishige Rokuhira was the most renowned man in Japan. As a master swordsmith, he forged six enchanted blades, each imbued with a special power that secured the nation's victory. After the war, Kunishige retired to the mountains with his son, Chihiro, who began diligently learning the craft. Nearing his 15th birthday, the level-headed Chihiro resolved to one day succeed his father. However, his plans were derailed when he witnessed a group of powerful sorcerers kill his father and steal the sacred blades.\n\nThree years after the incident, Chihiro lives on with hatred in his heart and an intense desire for revenge. Wielding the Enten, the seventh and final enchanted blade Kunishige created in secret, Chihiro cuts down evildoers associated with the Hishaku—the organization he believes to be responsible for his father's death. Chihiro has yet to unlock the Enten's full potential or perfect his swordsmanship, but he will stop at nothing to retrieve the stolen katanas, avenge his father, and honor the legacy he left behind.\n\n[Written by MAL Rewrite]"
     },
     {
       "id": "kitsu:49424",
@@ -164,7 +164,7 @@
       "description": "Genres: Comedy, School, Shounen, Sports, Team Sports\nSecond season of Boukyaku Battery."
     },
     {
-      "id": "kitsu:13510",
+      "id": "kitsu:50847",
       "type": "series",
       "name": "Kidou Senshi Gundam RG XARX-ZERO",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214380-s4oDV8jyL1zQ.png",
@@ -220,7 +220,7 @@
       "description": "Genres: Romance, School\nHiruno Hizashi, a freshman at a super-elite high school, has just finished his first academic proficiency test of the year. He anxiously awaits the results, which will set the tone for his next three years at school. But due to a mistake on his answer sheet, he receives an abysmal score and gets sent to remedial lessons! If there's one silver lining, he's not the only one—and his comrade could be the girl of his dreams?!\n\n(Source: Yen Press)"
     },
     {
-      "id": "kitsu:13510",
+      "id": "kitsu:49023",
       "type": "series",
       "name": "Minami-ke: Korekara",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx179088-Lh6Xh2PmW0LC.jpg",
@@ -234,7 +234,7 @@
       "description": "Genres: Action, Fantasy, Seinen\nPart two of Shuiro no Kamen."
     },
     {
-      "id": "kitsu:13510",
+      "id": "kitsu:50944",
       "type": "series",
       "name": "Boku no Suki na Hito ga Suki na Hito",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216312-gbIA5ujUIr37.jpg",
@@ -248,7 +248,7 @@
       "description": "Genres: Adult Cast, Comedy\nDue to the constant mistreatment she received while working for an advertising agency, Kanako Nishino—an emotional girl with a penchant for animal-based puns—decided to quit her job and search for a better one. To her surprise, Kanako finds out that the new company she has applied for is actually an assassins' organization, and she passes the entrance exam with flying colors! Kanako begins her new and exciting life as a professional assassin.\n\n[Written by MAL Rewrite]"
     },
     {
-      "id": "kitsu:13510",
+      "id": "kitsu:49849",
       "type": "series",
       "name": "Tenkaichi: Nihon Saikyou Bugeisha Ketteisen",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx193296-jbZOdDKmrIVO.jpg",
@@ -302,16 +302,16 @@
     {
       "id": "kitsu:13510",
       "type": "series",
-      "name": "Shin Kochira Katsushikaku Kameari Kouenmae Hashutsujo",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204361-QRJdH3RHoqXk.jpg",
-      "description": "Genres: Adult Cast, Comedy, Gag Humor, Shounen\nRyoutsu, being an underpaid policeman, is always coming up with underhanded schemes in order to make a quick buck. But in the end, his plans (which are ridiculous to begin with) always go wrong and land him in big trouble with the chief."
+      "name": "Odoru Sennen Kazoku",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214483-NV4TuIJBSFjv.jpg",
+      "description": "Genres: Action, Comedy, Seinen, Supernatural\nSeven immortal siblings born in England possess humanity's ultimate dream: eternal life. But their gift makes them targets for the criminal underworld, corrupt hospitals, and international military organizations! After centuries apart, this extraordinary family reunites for a thrilling new chapter in their lives.\n\n(Source: Orange Inc.)"
     },
     {
       "id": "kitsu:13510",
       "type": "series",
-      "name": "Odoru Sennen Kazoku",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214483-NV4TuIJBSFjv.jpg",
-      "description": "Genres: Action, Comedy, Seinen, Supernatural\nSeven immortal siblings born in England possess humanity's ultimate dream: eternal life. But their gift makes them targets for the criminal underworld, corrupt hospitals, and international military organizations! After centuries apart, this extraordinary family reunites for a thrilling new chapter in their lives.\n\n(Source: Orange Inc.)"
+      "name": "Shin Kochira Katsushikaku Kameari Kouenmae Hashutsujo",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204361-QRJdH3RHoqXk.jpg",
+      "description": "Genres: Adult Cast, Comedy, Gag Humor, Shounen\nRyoutsu, being an underpaid policeman, is always coming up with underhanded schemes in order to make a quick buck. But in the end, his plans (which are ridiculous to begin with) always go wrong and land him in big trouble with the chief."
     },
     {
       "id": "kitsu:13510",
